@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Scholarship Portal - Sign Up</title>
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css?family=Poppins&display=swap" rel="stylesheet">
+
+    <!-- Bootstrap 5 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: #f3e0e2;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+
+        .signup-card {
+            background: #fff;
+            border-radius: 15px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+            width: 100%;
+            max-width: 400px;
+            padding: 40px 30px;
+            text-align: center;
+        }
+
+        .signup-card h1 {
+            font-weight: bold;
+            margin-bottom: 20px;
+        }
+
+        .signup-card p {
+            font-size: 14px;
+            color: #555;
+            margin-bottom: 30px;
+        }
+
+        .signup-card input {
+            width: 100%;
+            padding: 12px 15px;
+            margin-bottom: 20px;
+            border: 1px solid #ccc;
+            border-radius: 8px;
+            font-size: 14px;
+        }
+
+        .signup-card button {
+            width: 100%;
+            padding: 12px;
+            border-radius: 25px;
+            border: none;
+            background: linear-gradient(to right, #FF4B2B, #FF416C);
+            color: #fff;
+            font-weight: bold;
+            text-transform: uppercase;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .signup-card button:hover {
+            transform: scale(1.05);
+        }
+
+        .social-container {
+            margin: 20px 0;
+        }
+
+        .social-container a {
+            border: 1px solid #ddd;
+            border-radius: 50%;
+            display: inline-flex;
+            justify-content: center;
+            align-items: center;
+            width: 45px;
+            height: 45px;
+            margin: 0 5px;
+            color: #333;
+            transition: 0.3s;
+        }
+
+        .social-container a:hover {
+            background: #FF4B2B;
+            color: #fff;
+            border-color: #FF4B2B;
+        }
+
+        .portal-info {
+            margin-top: 20px;
+            color: #FF416C;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <div class="signup-card">
+        <h1>Sign Up</h1>
+        <p>Join the Scholarship Portal</p>
+
+        <div class="social-container">
+            <a href="https://www.facebook.com/login/"><i class="fa fa-facebook fa-lg"></i></a>
+            <a href="https://twitter.com/i/flow/login"><i class="fa fa-twitter fa-lg"></i></a>
+        </div>
+
+        <form id="signupForm">
+            <input type="email" name="email" id="email" placeholder="Email" required>
+            <input type="password" name="password" id="password" placeholder="Password" required>
+            <input type="password" name="confirmPassword" id="confirmPassword" placeholder="Confirm Password" required>
+            <button type="submit">Sign Up</button>
+        </form>
+
+        <div class="portal-info">
+            SCHOLARSHIP PORTAL<br>Helping students succeed
+        </div>
+    </div>
+
+    <!-- Bootstrap Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Firebase Authentication -->
+    <script type="module">
+        import { initializeApp } from "https://www.gstatic.com/firebasejs/10.8.1/firebase-app.js";
+        import { getAnalytics } from "https://www.gstatic.com/firebasejs/10.8.1/firebase-analytics.js";
+        import { getAuth, createUserWithEmailAndPassword } from "https://www.gstatic.com/firebasejs/10.8.1/firebase-auth.js";
+
+        const firebaseConfig = {
+            apiKey: "AIzaSyCbIOxE4DAcA79PYo8MZS6Frquhg6thH9U",
+            authDomain: "login-nisp.firebaseapp.com",
+            projectId: "login-nisp",
+            storageBucket: "login-nisp.appspot.com",
+            messagingSenderId: "352137352736",
+            appId: "1:352137352736:web:947108e7935be756a90e45",
+            measurementId: "G-K8JK53HV1J"
+        };
+
+        const app = initializeApp(firebaseConfig);
+        const analytics = getAnalytics(app);
+        const auth = getAuth();
+
+        const signupForm = document.getElementById('signupForm');
+        signupForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+            
+            const email = signupForm['email'].value;
+            const password = signupForm['password'].value;
+            const confirmPassword = signupForm['confirmPassword'].value;
+
+            if (password !== confirmPassword) {
+                alert("Passwords do not match.");
+                return;
+            }
+
+            createUserWithEmailAndPassword(auth, email, password)
+                .then((userCredential) => {
+                    console.log('User created:', userCredential.user);
+                    alert('User created successfully! Redirecting to login page...');
+                    window.location.href = "login.html";
+                })
+                .catch((error) => {
+                    console.error('Sign up error:', error.message);
+                    alert(error.message);
+                });
+        });
+    </script>
+</body>
+</html>
