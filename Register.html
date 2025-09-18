@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Scholarship Portal</title>
+    <!-- Required meta tags -->
+    <meta charset="utf-8" />
+    <meta
+            name="viewport"
+            content="width=device-width, initial-scale=1, shrink-to-fit=no"
+    />
+
+    <!-- Bootstrap CSS v5.2.1 -->
+    <link
+            href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+            rel="stylesheet"
+    />
+
+    <!-- Import Google font - Poppins -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@200;300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Poppins", sans-serif;
+        }
+        body {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+        .container {
+            position: relative;
+            max-width: 700px;
+            width: 100%;
+            background: #fff;
+            padding: 25px;
+            border-radius: 8px;
+            box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+        }
+        .container header {
+            font-size: 1.5rem;
+            color: #333;
+            font-weight: 500;
+            text-align: center;
+        }
+        .container .form {
+            margin-top: 30px;
+        }
+        .form .input-box {
+            width: 100%;
+            margin-top: 20px;
+        }
+        .input-box label {
+            color: #333;
+        }
+        .form :where(.input-box input, .select-box ) {
+            position: relative;
+            height: 50px;
+            width: 100%;
+            outline: none;
+            font-size: 1rem;
+            color: #707070;
+            margin-top: 8px;
+            border: 1px solid #ddd;
+            border-radius: 6px;
+            padding: 0 15px;
+        }
+        .input-box input:focus {
+            box-shadow: 0 1px 0 rgba(0, 0, 0, 0.1);
+        }
+        .form-check input:focus {
+            box-shadow: 0 1px 0 rgba(0, 0, 0, 0.1);
+            margin-top: 12px;
+        }
+        .form .column {
+            display: flex;
+            column-gap: 15px;
+        }
+        .form .gender-box {
+            margin-top: 20px;
+        }
+        .gender-box h3 {
+            color: #333;
+            font-size: 1rem;
+            font-weight: 400;
+            margin-bottom: 8px;
+        }
+        .form :where(.gender-option, .gender) {
+            display: flex;
+            align-items: center;
+            column-gap: 50px;
+            flex-wrap: wrap;
+        }
+        .form .gender {
+            column-gap: 5px;
+        }
+        .gender input {
+            accent-color: rgb(130, 106, 251);
+        }
+        .form :where(.gender input, .gender label) {
+            cursor: pointer;
+        }
+        .gender label {
+            color: #707070;
+        }
+        .address :where(input, .select-box) {
+            margin-top: 15px;
+        }
+        .select-box select {
+            height: 100%;
+            width: 100%;
+            outline: none;
+            border: none;
+            color: #707070;
+            font-size: 1rem;
+        }
+        .form button {
+            height: 55px;
+            width: 100%;
+            color: #fff;
+            font-size: 1rem;
+            font-weight: 400;
+            margin-top: 30px;
+            border: none;
+            cursor: pointer;
+            transition: all 0.2s ease;
+            background: rgb(130, 106, 251);
+        }
+        .form button:hover {
+            background: rgb(88, 56, 250);
+        }
+        /* /Responsive */
+        @media screen and (max-width: 500px) {
+            .form .column {
+                flex-wrap: wrap;
+            }
+            .form :where(.gender-option, .gender) {
+                row-gap: 15px;
+            }
+        }
+        /* Checkboxes */
+        .form-check {
+            margin-top: 15px;
+        }
+
+        .form-check input[type="checkbox"] {
+            display: inline-block;
+            width: auto;
+            margin-right: 5px; /* Adjust as needed */
+        }
+
+        .form-check-label {
+            display: inline-block;
+            margin-bottom: 5px;
+        }
+        #flexCheckChecked{
+            color: rgb(88, 56, 250);
+        }
+        /* Footer styles */
+        .footer {
+            background-color: #333;
+            color: #fff;
+            padding: 20px;
+            text-align: center;
+        }
+        .footer .row {
+            margin-bottom: 10px;
+        }
+        .footer a {
+            color: #fff;
+            text-decoration: none;
+            margin: 0 10px;
+            transition: color 0.3s ease;
+        }
+        .footer a:hover {
+            color: #ffcc00;
+        }
+        .footer ul {
+            list-style: none;
+            padding: 0;
+        }
+        .footer ul li {
+            display: inline;
+            margin: 0 10px;
+        }
+    </style>
+</head>
+<body>
+<header>
+    <!-- place navbar here -->
+</header>
+<main>
+    <marquee><h6 style="color: red; font-family: Poppins, sans-serif;">
+        *Fill the following form to check your scholarship eligibility*
+    </h6></marquee>
+
+    <section class="container">
+        <header>Scholarship Portal</header>
+        <form action="#" class="form">
+            <div class="input-box">
+                <label>Full Name</label>
+                <input type="text" placeholder="Enter full name" required />
+            </div>
+
+            <div class="input-box">
+                <label>Email Address</label>
+                <input type="text" placeholder="Enter email address" required />
+            </div>
+
+            <div class="column">
+                <div class="input-box">
+                    <label>Phone Number</label>
+                    <input type="number" placeholder="Enter phone number" required />
+                </div>
+                <div class="input-box">
+                    <label>Birth Date</label>
+                    <input type="date" placeholder="Enter birth date" required />
+                </div>
+            </div>
+            <div class="gender-box">
+                <h3>Gender</h3>
+                <div class="gender-option">
+                    <div class="gender">
+                        <input type="radio" id="check-male" name="gender" checked />
+                        <label for="check-male">male</label>
+                    </div>
+                    <div class="gender">
+                        <input type="radio" id="check-female" name="gender" />
+                        <label for="check-female">Female</label>
+                    </div>
+                    <div class="gender">
+                        <input type="radio" id="check-other" name="gender" />
+                        <label for="check-other">prefer not to say</label>
+                    </div>
+                </div>
+            </div>
+            <div class="gender-box">
+                <h3>Select your category for scholarships</h3>
+                <div class="gender">
+                    <input id="general" type="radio" name="caste" value="general" />
+                    <label
+                            class="form-check-label"
+                            for="general"
+                            style="margin-right: 13px"
+                    >
+                        General
+                    </label>
+                </div>
+                <div class="gender">
+                    <input id="obc" type="radio" name="caste" value="obc" />
+                    <label
+                            class="form-check-label"
+                            for="obc"
+                            style="margin-right: 13px"
+                    >
+                        OBC
+                    </label>
+                </div>
+                <div class="gender">
+                    <input id="sc" type="radio" name="caste" value="sc" />
+                    <label
+                            class="form-check-label"
+                            for="sc"
+                            style="margin-right: 13px"
+                    >
+                        SC
+                    </label>
+                </div>
+                <div class="gender">
+                    <input id="st" type="radio" name="caste" value="st" />
+                    <label
+                            class="form-check-label"
+                            for="st"
+                            style="margin-right: 13px"
+                    >
+                        ST
+                    </label>
+                </div>
+                <div class="gender">
+                    <input id="abroad" type="radio" name="caste" value="abroad" />
+                    <label
+                            class="form-check-label"
+                            for="abroad"
+                            style="margin-right: 13px"
+                    >
+                        Abroad
+                    </label>
+                </div>
+            </div>
+            <button type="submit" class="btn btn-primary mt-3">Submit</button>
+        </form>
+    </section>
+</main>
+<footer>
+    <!-- place footer here -->
+</footer>
+
+<!-- Bootstrap JavaScript Libraries -->
+<script
+        src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"
+        integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r"
+        crossorigin="anonymous"
+></script>
+<script
+        src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.min.js"
+        integrity="sha384-BBtl+eGJRgqQAUMxJ7pMwbEyER4l1g+O15P+16Ep7Q9Q+zqX6gSbd85u4mG4QzX+"
+        crossorigin="anonymous"
+></script>
+<script>
+    document
+            .querySelector(".form")
+            .addEventListener("submit", function (event) {
+                event.preventDefault();
+                const selectedCaste = document.querySelector(
+                        'input[name="caste"]:checked'
+                );
+                if (selectedCaste) {
+                    const casteValue = selectedCaste.value;
+                    let url = "";
+
+                    // Define URLs for each caste option
+                    switch (casteValue) {
+                        case "general":
+                            url = "http://127.0.0.1:5500/General_scholarship.html";
+                            break;
+                        case "obc":
+                            url = "http://127.0.0.1:5500/OBC_scholarship.html";
+                            break;
+                        case "sc":
+                            url = "http://127.0.0.1:5500/Sc_scholarship.html";
+                            break;
+                        case "st":
+                            url = "http://127.0.0.1:5500/St_scholarship.html";
+                            break;
+                        case "abroad":
+                            url = "http://127.0.0.1:5500/Abroad_Scholarships.html";
+                            break;
+                        default:
+                            url = "https://example.com"; // Default URL if none selected
+                    }
+
+                    // Open URL in new tab/window
+                    window.open(url, "_blank");
+                } else {
+                    alert("Please select a caste.");
+                }
+            });
+</script>
+<script src="https://www.gstatic.com/firebasejs/9.6.0/firebase-app.js"></script>
+<script src="https://www.gstatic.com/firebasejs/9.6.0/firebase-auth.js"></script>
+<script>
+    // Firebase configuration
+    const firebaseConfig = {
+        apiKey: "AIzaSyCbIOxE4DAcA79PYo8MZS6Frquhg6thH9U",
+  authDomain: "login-nisp.firebaseapp.com",
+  projectId: "login-nisp",
+  storageBucket: "login-nisp.appspot.com",
+  messagingSenderId: "352137352736",
+  appId: "1:352137352736:web:947108e7935be756a90e45",
+  measurementId: "G-K8JK53HV1J"
+    };
+
+    // Initialize Firebase
+    firebase.initializeApp(firebaseConfig);
+
+    // Registration form
+    const registrationForm = document.getElementById('registration-form');
+
+    registrationForm.addEventListener('submit', (e) => {
+        e.preventDefault();
+
+        const fullName = document.getElementById('fullName').value;
+        const email = document.getElementById('email').value;
+        const phoneNumber = document.getElementById('phoneNumber').value;
+        const birthDate = document.getElementById('birthDate').value;
+
+        // Create account with email and password
+        firebase.auth().createUserWithEmailAndPassword(email, 'password')
+            .then((userCredential) => {
+                // Signed in
+                const user = userCredential.user;
+                console.log('User created:', user);
+                // You can now store additional user data to Firestore or Realtime Database
+            })
+            .catch((error) => {
+                const errorCode = error.code;
+                const errorMessage = error.message;
+                console.error(errorMessage);
+            });
+    });
+</script>
+
+</body>
+</html>
+</body>
+</html>

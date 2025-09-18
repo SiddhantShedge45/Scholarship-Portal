@@ -1,0 +1,858 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>National Scholarships</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-+0z4P/DziGqDkXQm5NX4vm2Z8h5wBrvLI3FZwKuhA0PAdYf2V4R5f6IH1eViu+kl"
+        crossorigin="anonymous">
+    <style>
+        body {
+            background-color: #fff;
+            color: #000;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        h1 {
+            text-align: center;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        th,
+        td {
+            border: 1px solid #000;
+            padding: 8px;
+            text-align: left;
+        }
+
+        th {
+            background-color: #000;
+            color: #fff;
+        }
+
+        th:first-child,
+        td:first-child {
+            width: 30%;
+        }
+
+        th:nth-child(2),
+        td:nth-child(2) {
+            width: 40%;
+        }
+
+        th:last-child,
+        td:last-child {
+            width: 30%;
+        }
+    </style>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap">
+</head>
+<body>
+
+    <h1>National Scholarships Available In India</h1>
+
+    <table id="scholarshipsTable">
+        <tbody>
+            <tr>
+                <th>Scholarship Name</th>
+                <th>Eligibility Criteria</th>
+                <th>Application Deadline</th>
+            </tr>
+
+            <tr>
+                <td>National Scholarship Portal (NSP)</td>
+                <td>Open to Indian students pursuing various levels of education</td>
+                <td>Varies (depending on the scholarship)</td>
+            </tr>
+            <tr>
+                <td>Prime Minister's Scholarship Scheme</td>
+                <td>For the dependent wards/widows of Ex-Servicemen/Ex-Coast Guard personnel and their widows</td>
+                <td>Varies (depending on the scheme)</td>
+            </tr>
+            <tr>
+                <td>INSPIRE Scholarship</td>
+                <td>For students in the age group of 17-22 pursuing courses in natural or basic sciences at the B.Sc. or integrated M.Sc. level</td>
+                <td>Varies (usually around August)</td>
+            </tr>
+            <tr>
+                <td>Sardar Patel Scholarship</td>
+                <td>For students who have passed class 10 with at least 80% marks and have a family income less than INR 6 Lakhs per annum</td>
+                <td>Varies (depending on the scheme)</td>
+            </tr>
+            <tr>
+                <td>Fulbright-Nehru Master’s Fellowships</td>
+                <td>For Indian students pursuing a Master's degree at select U.S. colleges and universities</td>
+                <td>Varies (usually around May)</td>
+            </tr>
+            <tr>
+                <td>Commonwealth Scholarship and Fellowship Plan</td>
+                <td>For Indian students to pursue Master's and Ph.D. studies in the UK</td>
+                <td>Varies (usually around November)</td>
+            </tr>
+            <tr>
+                <td>Raman-Charpak Fellowship</td>
+                <td>For Indian and French students pursuing research in Master's and Ph.D. programs</td>
+                <td>Varies (depending on the program)</td>
+            </tr>
+            <tr>
+                <td>Inlaks Scholarship</td>
+                <td>For Indian students pursuing postgraduate studies at select universities in the United States, United Kingdom, and Europe</td>
+                <td>Varies (usually around April)</td>
+            </tr>
+            <tr>
+                <td>Maulana Azad National Fellowship for Minority Students</td>
+                <td>For minority students pursuing M.Phil. and Ph.D. degrees in various fields</td>
+                <td>Varies (usually around May)</td>
+            </tr>
+            <tr>
+                <td>Swami Vivekananda Merit-Cum-Means Scholarship</td>
+                <td>For economically backward students pursuing higher studies in West Bengal</td>
+                <td>Varies (usually around September)</td>
+            </tr>
+            <tr>
+                <td>Indira Gandhi Scholarship for Single Girl Child</td>
+                <td>For single girl children pursuing higher education</td>
+                <td>Varies (depending on the scheme)</td>
+            </tr>
+            <tr>
+                <td>Udayan Shalini Fellowship Program</td>
+                <td>For academically meritorious girls from economically underprivileged families</td>
+                <td>Varies (usually around July)</td>
+            </tr>
+            <tr>
+                <td>Dr. Manmohan Singh Scholarship</td>
+                <td>For students pursuing undergraduate and postgraduate studies at St. John's College, University of Cambridge</td>
+                <td>Varies (usually around March)</td>
+            </tr>
+            <tr>
+                <td>Aditya Birla Scholarship</td>
+                <td>For students from IITs, BITS Pilani, IIMs, XLRI, and law campuses pursuing higher studies abroad</td>
+                <td>Varies (usually around May)</td>
+            </tr>
+            <tr>
+                <td>Tata Trusts Scholarship Program</td>
+                <td>For students pursuing undergraduate studies in science, engineering, or medicine</td>
+                <td>Varies (usually around April)</td>
+            </tr>
+            <tr>
+                <td>Atul Maheshwari Scholarship</td>
+                <td>For economically weak meritorious students in Uttar Pradesh and Uttarakhand</td>
+                <td>Varies (usually around October)</td>
+            </tr>
+            <tr>
+                <td>Agastya International Foundation Scholarship</td>
+                <td>For underprivileged children with an interest in science</td>
+                <td>Varies (depending on the program)</td>
+            </tr>
+            <tr>
+                <td>Indira Gandhi Scholarship for Single Girl Child</td>
+                <td>For single girl children pursuing higher education</td>
+                <td>Varies (depending on the scheme)</td>
+            </tr>
+            <tr>
+                <td>Udayan Shalini Fellowship Program</td>
+                <td>For academically meritorious girls from economically underprivileged families</td>
+                <td>Varies (usually around July)</td>
+            </tr>
+            <tr>
+                <td>Dr. Manmohan Singh Scholarship</td>
+                <td>For students pursuing undergraduate and postgraduate studies at St. John's College, University of Cambridge</td>
+                <td>Varies (usually around March)</td>
+            </tr>
+            <tr>
+                <td>LIC Golden Jubilee Scholarship Scheme</td>
+                <td>For students who have passed Class 12th with at least 60% marks</td>
+                <td>Varies (usually around July)</td>
+            </tr>
+            <tr>
+                <td>ICMR Junior Research Fellowship</td>
+                <td>For Indian biomedical scientists to pursue Ph.D. research in Biomedical Sciences</td>
+                <td>Varies (usually around June)</td>
+            </tr>
+            <tr>
+                <td>Aditya Birla Scholarship Programme</td>
+                <td>For students of IITs, BITS Pilani, IIMs, XLRI Jamshedpur, and law students in India</td>
+                <td>Varies (usually around August)</td>
+            </tr>
+            <tr>
+                <td>Indira Gandhi Scholarship for Single Girl Child</td>
+                <td>For single girl children who are the only child in the family and have passed Class 10 with at least 60% marks</td>
+                <td>Varies (usually around November)</td>
+            </tr>
+            <tr>
+                <td>Mahindra All India Talent Scholarship</td>
+                <td>For students from the 1st year of a full-time diploma or degree course at an Indian college</td>
+                <td>Varies (usually around July)</td>
+            </tr>
+            <tr>
+                <td>Begum Hazrat Mahal National Scholarship</td>
+                <td>For minority communities, girl students from Class 9 to 12 who have scored at least 50% marks in the previous class</td>
+                <td>Varies (usually around October)</td>
+            </tr>
+            <tr>
+                <td>Kishore Vaigyanik Protsahan Yojana (KVPY)</td>
+                <td>For students interested in pursuing courses in Basic Sciences and research careers in Science</td>
+                <td>Varies (usually around August)</td>
+            </tr>
+            <tr>
+                <td>Ratan Tata Scholarship for Engineering Students</td>
+                <td>For engineering students studying in their second year at select institutions</td>
+                <td>Varies (usually around June)</td>
+            </tr>
+            <tr>
+                <td>Swarna Jayanti Fellowships Scheme</td>
+                <td>For young scientists to pursue cutting-edge research in India</td>
+                <td>Varies (usually around April)</td>
+            </tr>
+            <tr>
+                <td>Dhirubhai Ambani Scholarship Programme</td>
+                <td>For meritorious students pursuing studies at select premier academic institutions in India</td>
+                <td>Varies (usually around August)</td>
+            </tr>
+            <tr>
+                <td>Tata Trusts Means Grant Scholarship</td>
+                <td>For students from economically weaker sections pursuing higher education in India</td>
+                <td>Varies (usually around June)</td>
+            </tr>
+            <tr>
+                <td>Jawaharlal Nehru Scholarship for Doctoral Studies</td>
+                <td>For Ph.D. students pursuing research in India</td>
+                <td>Varies (usually around July)</td>
+            </tr>
+            <tr>
+                <td>North-South Foundation Scholarship</td>
+                <td>For academically talented but financially needy students in India</td>
+                <td>Varies (usually around August)</td>
+            </tr>
+            <tr>
+                <td>Post-Graduate Indira Gandhi Scholarship for Single Girl Child</td>
+                <td>For single girl children pursuing postgraduate studies</td>
+                <td>Varies (usually around October)</td>
+            </tr>
+            <tr>
+                <td>Samsung Star Scholar Program</td>
+                <td>For meritorious students pursuing engineering from select colleges</td>
+                <td>Varies (usually around May)</td>
+            </tr>
+            <tr>
+                <td>Narotam Sekhsaria Scholarship Programme</td>
+                <td>For Indian students pursuing postgraduate studies in various fields overseas</td>
+                <td>Varies (usually around April)</td>
+            </tr>
+            <tr>
+                <td>Atul Maheshwari Scholarship Program</td>
+                <td>For economically weaker sections of the society pursuing education</td>
+                <td>Varies (usually around September)</td>
+            </tr>
+            <tr>
+                <td>Aga Khan Foundation International Scholarship Programme</td>
+                <td>For Indian students pursuing postgraduate studies abroad</td>
+                <td>Varies (usually around March)</td>
+            </tr>
+            <tr>
+                <td>Indian Oil Academic Scholarships</td>
+                <td>For students pursuing full-time courses in Engineering, MBBS, MBA, and Masters in Geology/Geophysics</td>
+                <td>Varies (usually around August)</td>
+            </tr>
+            <tr>
+                <td>SOF National Science Olympiad</td>
+                <td>For students from Class 1 to 12 to test their knowledge in Science</td>
+                <td>Varies (usually around September)</td>
+            </tr>
+
+            
+            <tr>
+                <td>Pre-Matric Scholarship for OBC Students</td>
+                <td>For OBC students studying in classes 1 to 10</td>
+                <td>Varies (usually around September)</td>
+            </tr>
+            <tr>
+                <td>Post-Matric Scholarship for OBC Students</td>
+                <td>For OBC students studying in classes 11 to postgraduate level</td>
+                <td>Varies (usually around September)</td>
+            </tr>
+            <tr>
+                <td>Merit Cum Means Scholarship for OBC Students</td>
+                <td>For OBC students pursuing technical and professional courses</td>
+                <td>Varies (usually around August)</td>
+            </tr>
+            <tr>
+                <td>Central Sector Scholarship Scheme for OBC Students</td>
+                <td>For OBC students pursuing higher education</td>
+                <td>Varies (usually around August)</td>
+            </tr>
+            <tr>
+                <td>Top Class Education Scheme for SC Students</td>
+                <td>Financial support to meritorious OBC students pursuing higher studies</td>
+                <td>Varies (usually around July)</td>
+            </tr>
+            <tr>
+                <td>Dr. Ambedkar Post Matric Scholarship for OBC Students</td>
+                <td>For OBC students studying in post-matric classes</td>
+                <td>Varies (depends on the state)</td>
+            </tr>
+            <tr>
+                <td>Pre-Matric Scholarship for SC/ST/OBC Students</td>
+                <td>Financial assistance to SC/ST/OBC students studying in classes 9 and 10</td>
+                <td>Varies (depends on the state)</td>
+            </tr>
+            <tr>
+                <td>Prime Minister's Scholarship Scheme for OBC Students</td>
+                <td>For OBC students pursuing professional courses at degree or diploma levels</td>
+                <td>Varies (depends on the state)</td>
+            </tr>
+            <tr>
+                <td>Pre-Matric Scholarship for OBC Students with Disabilities</td>
+                <td>For OBC students with disabilities studying in classes 1 to 10</td>
+                <td>Varies (depends on the state)</td>
+            </tr>
+            <tr>
+                <td>Post-Matric Scholarship for OBC Students with Disabilities</td>
+                <td>For OBC students with disabilities studying in classes 11 to postgraduate level</td>
+                <td>Varies (depends on the state)</td>
+            </tr>
+            <tr>
+                <td>Post-Matric Scholarship Scheme for OBC Students</td>
+                <td>Financial assistance to OBC students studying in classes 11 and above</td>
+                <td>Varies (depends on the state)</td>
+            </tr>
+            <tr>
+                <td>Pre-Matric Scholarship Scheme for OBC Students</td>
+                <td>Financial support to OBC students studying in classes 1 to 10</td>
+                <td>Varies (depends on the state)</td>
+            </tr>
+            <tr>
+                <td>Merit Scholarship for OBC Students</td>
+                <td>For academically talented OBC students pursuing higher education</td>
+                <td>Varies (depends on the institution)</td>
+            </tr>
+            <tr>
+                <td>Dr. Ambedkar Central Sector Scheme of Scholarships for OBC Students</td>
+                <td>For OBC students pursuing higher education in professional courses</td>
+                <td>Varies (depends on the institution)</td>
+            </tr>
+            <tr>
+                <td>Post-Matric Scholarship for OBC Students (State-specific)</td>
+                <td>Financial assistance to OBC students pursuing post-matric studies</td>
+                <td>Varies (depends on the state)</td>
+            </tr>
+            <tr>
+                <td>Merit-cum-Means Scholarship for OBC Students</td>
+                <td>Financial support to OBC students pursuing professional or technical courses</td>
+                <td>Varies (depends on the institution)</td>
+            </tr>
+            <tr>
+                <td>Pre-Matric Scholarship for OBC Students with Disabilities</td>
+                <td>Financial assistance to OBC students with disabilities studying in classes 1 to 10</td>
+                <td>Varies (depends on the state)</td>
+            </tr>
+            <tr>
+                <td>Post-Matric Scholarship for OBC Students with Disabilities</td>
+                <td>Financial assistance to OBC students with disabilities studying in classes 11 and above</td>
+                <td>Varies (depends on the state)</td>
+            </tr>
+            <tr>
+                <td>Chief Minister's Merit Scholarship Scheme for OBC Students</td>
+                <td>For meritorious OBC students pursuing higher studies</td>
+                <td>Varies (depends on the state)</td>
+            </tr>
+            <tr>
+                <td>Fee Waiver Scheme for OBC Students</td>
+                <td>Waiver of tuition fees for economically backward OBC students</td>
+                <td>Varies (depends on the institution)</td>
+            </tr>
+            <tr>
+                <td>Central Sector Scheme of Scholarship for College and University Students</td>
+                <td>OBC students pursuing higher education in recognized colleges and universities</td>
+                <td>Varies (depends on the institution)</td>
+            </tr>
+            <tr>
+                <td>National Fellowship for OBC Students</td>
+                <td>Research fellowship for OBC students pursuing M.Phil. and Ph.D. degrees</td>
+                <td>Varies (depends on the institution)</td>
+            </tr>
+            <tr>
+                <td>Top Class Education Scheme for SC Students</td>
+                <td>Financial assistance for OBC students pursuing full-time technical and professional courses</td>
+                <td>Varies (depends on the institution)</td>
+            </tr>
+            <tr>
+                <td>Post-Doctoral Fellowship for OBC Scholars</td>
+                <td>Research fellowship for OBC scholars after obtaining Ph.D. degrees</td>
+                <td>Varies (depends on the institution)</td>
+            </tr>
+            <tr>
+                <td>Pre-Matric Scholarship for OBC Students Studying in Class 9 and 10</td>
+                <td>Financial assistance to OBC students studying in classes 9 and 10</td>
+                <td>Varies (depends on the state)</td>
+            </tr>
+            <tr>
+                <td>Post-Matric Scholarship for OBC Students Pursuing Higher Education</td>
+                <td>Financial assistance to OBC students pursuing higher education</td>
+                <td>Varies (depends on the state)</td>
+            </tr>
+            <tr>
+                <td>Merit-cum-Means Scholarship for Professional and Technical Courses</td>
+                <td>Financial support to OBC students pursuing professional or technical courses</td>
+                <td>Varies (depends on the institution)</td>
+            </tr>
+            <tr>
+                <td>Post Matric Scholarship Scheme for Minorities</td>
+                <td>Financial assistance to OBC students belonging to minority communities</td>
+                <td>Varies (depends on the state)</td>
+            </tr>
+            <tr>
+                <td>Pre-Matric Scholarship for Children of those engaged in unclean occupations</td>
+                <td>Financial assistance to OBC students whose parents are engaged in unclean occupations</td>
+                <td>Varies (depends on the state)</td>
+            </tr>
+            <tr>
+                <td>Pre-Matric Scholarship for Children of those engaged in unclean occupations</td>
+                <td>Financial assistance to OBC students whose parents are engaged in unclean occupations</td>
+                <td>Varies (depends on the state)</td>
+            </tr>
+            <tr>
+                <td>Dr. B.R. Ambedkar Post-Matric Scholarship for Economically Backward Classes (EBC) Students</td>
+                <td>Financial assistance to OBC students from economically backward classes</td>
+                <td>Varies (depends on the state)</td>
+            </tr>
+            <tr>
+                <td>Post-Matric Scholarship for OBC Students</td>
+                <td>Financial assistance to OBC students studying in post-matric classes</td>
+                <td>Varies (depends on the state)</td>
+            </tr>
+            <tr>
+                <td>Pre-Matric Scholarship for OBC Students</td>
+                <td>Financial assistance to OBC students studying in pre-matric classes</td>
+                <td>Varies (depends on the state)</td>
+            </tr>
+            <tr>
+                <td>Post-Matric Scholarship Scheme for OBC Students</td>
+                <td>Financial assistance to OBC students studying in post-matric classes</td>
+                <td>Varies (depends on the state)</td>
+            </tr>
+            <tr>
+                <td>Post Matric Scholarship for Other Backward Classes (OBC) Students, Karnataka</td>
+                <td>OBC students pursuing post-matriculation studies in Karnataka</td>
+                <td>Varies (depends on the state)</td>
+            </tr>
+            <tr>
+                <td>Pre Matric Scholarship Scheme for OBC Students, Himachal Pradesh</td>
+                <td>OBC students studying in classes 1 to 10 in Himachal Pradesh</td>
+                <td>Varies (depends on the state)</td>
+            </tr>
+            <tr>
+                <td>Post Matric Scholarship Scheme for OBC Students, Rajasthan</td>
+                <td>OBC students pursuing post-matriculation studies in Rajasthan</td>
+                <td>Varies (depends on the state)</td>
+            </tr>
+            <tr>
+                <td>Chief Minister's Merit Scholarship for Professional and Technical Courses, Kerala</td>
+                <td>OBC students with high academic performance pursuing professional and technical courses in Kerala</td>
+                <td>Varies (depends on the state)</td>
+            </tr>
+            <tr>
+                <td>Post Matric Scholarship for OBC Students, Bihar</td>
+                <td>OBC students pursuing post-matriculation studies in Bihar</td>
+                <td>Varies (depends on the state)</td>
+            </tr>
+                <td>Pre-Matric Scholarship Scheme for OBC Students</td>
+                <td>Financial assistance to OBC students studying in pre-matric classes</td>
+                <td>Varies (depends on the state)</td>
+            </tr>
+
+           
+
+            <tr>
+                <td>Post-Matric Scholarships for SC Students</td>
+                <td>For SC students pursuing post-secondary education at the post-matriculation level</td>
+                <td>Varies (depends on the state)</td>
+            </tr>
+            <tr>
+                <td>Pre-Matric Scholarships for SC Students</td>
+                <td>For SC students studying in classes 9 and 10</td>
+                <td>Varies (depends on the state)</td>
+            </tr>
+            <tr>
+                <td>Central Sector Scheme of Scholarships for College and University Students</td>
+                <td>For SC students pursuing higher education in recognized colleges and universities</td>
+                <td>Varies (depends on the institution)</td>
+            </tr>
+            <tr>
+                <td>Top Class Education Scheme for SC Students</td>
+                <td>Financial assistance for SC students pursuing full-time technical and professional courses</td>
+                <td>Varies (depends on the institution)</td>
+            </tr>
+            <tr>
+                <td>Dr. Ambedkar Central Sector Scheme of Scholarships for SC Students</td>
+                <td>For SC students pursuing higher education in professional courses</td>
+                <td>Varies (depends on the institution)</td>
+            </tr>
+            <tr>
+                <td>Merit-cum-Means Scholarship for Professional and Technical Courses</td>
+                <td>Financial support to SC students pursuing professional or technical courses</td>
+                <td>Varies (depends on the institution)</td>
+            </tr>
+            <tr>
+                <td>Post-Matric Scholarship for SC Students (State-specific)</td>
+                <td>Financial assistance to SC students pursuing post-matric studies</td>
+                <td>Varies (depends on the state)</td>
+            </tr>
+            <tr>
+                <td>Pre-Matric Scholarship for SC/ST/OBC Students</td>
+                <td>Financial assistance to SC/ST/OBC students studying in classes 9 and 10</td>
+                <td>Varies (depends on the state)</td>
+            </tr>
+            <tr>
+                <td>Pre-Matric Scholarship for SC/ST/OBC Students</td>
+                <td>Financial assistance to SC/ST/OBC students studying in classes 1 to 10</td>
+                <td>Varies (depends on the state)</td>
+            </tr>
+            <tr>
+                <td>Post-Matric Scholarship Scheme for SC Students</td>
+                <td>Financial assistance to SC students studying in classes 11 and above</td>
+                <td>Varies (depends on the state)</td>
+            </tr>
+            <tr>
+                <td>Pre-Matric Scholarship Scheme for SC Students</td>
+                <td>Financial support to SC students studying in classes 1 to 10</td>
+                <td>Varies (depends on the state)</td>
+            </tr>
+            <tr>
+                <td>Merit Scholarship for SC Students</td>
+                <td>For academically talented SC students pursuing higher education</td>
+                <td>Varies (depends on the institution)</td>
+            </tr>
+            <tr>
+                <td>Post-Matric Scholarship for SC Students (State-specific)</td>
+                <td>Financial assistance to SC students studying in post-matric classes</td>
+                <td>Varies (depends on the state)</td>
+            </tr>
+            <tr>
+                <td>Post-Matric Scholarship Scheme for SC Students</td>
+                <td>Financial assistance to SC students studying in post-matric classes</td>
+                <td>Varies (depends on the state)</td>
+            </tr>
+            <tr>
+                <td>Post-Matric Scholarship for SC Students Pursuing Higher Education</td>
+                <td>Financial assistance to SC students pursuing higher education</td>
+                <td>Varies (depends on the state)</td>
+            </tr>
+            <tr>
+                <td>Pre-Matric Scholarship for SC Students Studying in Class 9 and 10</td>
+                <td>Financial assistance to SC students studying in classes 9 and 10</td>
+                <td>Varies (depends on the state)</td>
+            </tr>
+            <tr>
+                <td>Post-Doctoral Fellowship for SC Scholars</td>
+                <td>Research fellowship for SC scholars after obtaining Ph.D. degrees</td>
+                <td>Varies (depends on the institution)</td>
+            </tr>
+            <tr>
+                <td>Pre-Matric Scholarship for Children of those engaged in unclean occupations</td>
+                <td>Financial assistance to SC students whose parents are engaged in unclean occupations</td>
+                <td>Varies (depends on the state)</td>
+            </tr>
+            <tr>
+                <td>Merit Scholarship for SC Students</td>
+                <td>For academically talented SC students pursuing higher education</td>
+                <td>Varies (depends on the institution)</td>
+            </tr>
+            <tr>
+                <td>Post-Matric Scholarship Scheme for SC Students</td>
+                <td>Financial assistance to SC students studying in post-matric classes</td>
+                <td>Varies (depends on the state)</td>
+            </tr>
+            <tr>
+                <td>Pre-Matric Scholarship Scheme for SC Students</td>
+                <td>Financial assistance to SC students studying in pre-matric classes</td>
+                <td>Varies (depends on the state)</td>
+            </tr>
+            <tr>
+                <td>Dr. B.R. Ambedkar Post-Matric Scholarship for Economically Backward Classes (EBC) Students</td>
+                <td>Financial assistance to SC students from economically backward classes</td>
+                <td>Varies (depends on the state)</td>
+            </tr>
+            <tr>
+                <td>Chief Minister's Merit Scholarship for SC Students</td>
+                <td>For meritorious SC students pursuing higher studies</td>
+                <td>Varies (depends on the state)</td>
+            </tr>
+            <tr>
+                <td>Fee Waiver Scheme for SC Students</td>
+                <td>Waiver of tuition fees for economically backward SC students</td>
+                <td>Varies (depends on the institution)</td>
+            </tr>
+            <tr>
+                <td>Dr. Ambedkar Central Sector Scheme of Scholarships for SC Students</td>
+                <td>For SC students pursuing higher education in professional courses</td>
+                <td>Varies (depends on the institution)</td>
+            </tr>
+            <tr>
+                <td>Post-Matric Scholarship for SC Students (State-specific)</td>
+                <td>Financial assistance to SC students pursuing post-matric studies</td>
+                <td>Varies (depends on the state)</td>
+            </tr>
+            <tr>
+                <td>National Fellowship for SC Students</td>
+                <td>Research fellowship for SC students pursuing M.Phil. and Ph.D. degrees</td>
+                <td>Varies (depends on the institution)</td>
+            </tr>
+            <tr>
+                <td>Top Class Education Scheme for SC Students</td>
+                <td>Financial assistance for SC students pursuing full-time technical and professional courses</td>
+                <td>Varies (depends on the institution)</td>
+            </tr>
+            <tr>
+                <td>Post-Doctoral Fellowship for SC Scholars</td>
+                <td>Research fellowship for SC scholars after obtaining Ph.D. degrees</td>
+                <td>Varies (depends on the institution)</td>
+            </tr>
+            <tr>
+                <td>Pre-Matric Scholarship for Children of those engaged in unclean occupations</td>
+                <td>Financial assistance to SC students whose parents are engaged in unclean occupations</td>
+                <td>Varies (depends on the state)</td>
+            </tr>
+            <tr>
+                <td>Central Sector Scheme of Scholarship for College and University Students</td>
+                <td>SC students pursuing higher education in recognized colleges and universities</td>
+                <td>Varies (depends on the institution)</td>
+            </tr>
+            <tr>
+                <td>Post-Matric Scholarship for Other Backward Classes (OBC) Students, Karnataka</td>
+                <td>SC students pursuing post-matriculation studies in Karnataka</td>
+                <td>Varies (depends on the state)</td>
+            </tr>
+            <tr>
+                <td>Pre Matric Scholarship Scheme for SC Students, Himachal Pradesh</td>
+                <td>SC students studying in classes 1 to 10 in Himachal Pradesh</td>
+                <td>Varies (depends on the state)</td>
+            </tr>
+            <tr>
+                <td>Post Matric Scholarship Scheme for SC Students, Rajasthan</td>
+                <td>SC students pursuing post-matriculation studies in Rajasthan</td>
+                <td>Varies (depends on the state)</td>
+            </tr>
+            <tr>
+                <td>Chief Minister's Merit Scholarship for Professional and Technical Courses, Kerala</td>
+                <td>SC students with high academic performance pursuing professional and technical courses in Kerala</td>
+                <td>Varies (depends on the state)</td>
+            </tr>
+            <tr>
+                <td>Post Matric Scholarship for SC Students, Bihar</td>
+                <td>SC students pursuing post-matriculation studies in Bihar</td>
+                <td>Varies (depends on the state)</td>
+            </tr>
+            <tr>
+                <td>Pre-Matric Scholarship for SC Students</td>
+                <td>Financial assistance to SC students studying in pre-matric classes</td>
+                <td>Varies (depends on the state)</td>
+            </tr>
+            <tr>
+                <td>Pre-Matric Scholarship Scheme for SC Students</td>
+                <td>Financial assistance to SC students studying in pre-matric classes</td>
+                <td>Varies (depends on the state)</td>
+            </tr>
+
+
+            <tr>
+                <td>Post-Matric Scholarships for ST Students</td>
+                <td>For ST students pursuing post-secondary education at the post-matriculation level</td>
+                <td>Varies (depends on the state)</td>
+            </tr>
+            <tr>
+                <td>Pre-Matric Scholarships for ST Students</td>
+                <td>For ST students studying in classes 9 and 10</td>
+                <td>Varies (depends on the state)</td>
+            </tr>
+            <tr>
+                <td>Central Sector Scheme of Scholarships for College and University Students</td>
+                <td>For ST students pursuing higher education in recognized colleges and universities</td>
+                <td>Varies (depends on the institution)</td>
+            </tr>
+            <tr>
+                <td>Top Class Education Scheme for ST Students</td>
+                <td>Financial assistance for ST students pursuing full-time technical and professional courses</td>
+                <td>Varies (depends on the institution)</td>
+            </tr>
+            <tr>
+                <td>Dr. Ambedkar Central Sector Scheme of Scholarships for ST Students</td>
+                <td>For ST students pursuing higher education in professional courses</td>
+                <td>Varies (depends on the institution)</td>
+            </tr>
+            <tr>
+                <td>Merit-cum-Means Scholarship for Professional and Technical Courses</td>
+                <td>Financial support to ST students pursuing professional or technical courses</td>
+                <td>Varies (depends on the institution)</td>
+            </tr>
+            <tr>
+                <td>Post-Matric Scholarship for ST Students (State-specific)</td>
+                <td>Financial assistance to ST students pursuing post-matric studies</td>
+                <td>Varies (depends on the state)</td>
+            </tr>
+            <tr>
+                <td>Pre-Matric Scholarship for ST/SC/OBC Students</td>
+                <td>Financial assistance to ST/SC/OBC students studying in classes 9 and 10</td>
+                <td>Varies (depends on the state)</td>
+            </tr>
+            <tr>
+                <td>Pre-Matric Scholarship for ST/SC/OBC Students</td>
+                <td>Financial assistance to ST/SC/OBC students studying in classes 1 to 10</td>
+                <td>Varies (depends on the state)</td>
+            </tr>
+            <tr>
+                <td>Post-Matric Scholarship Scheme for ST Students</td>
+                <td>Financial assistance to ST students studying in classes 11 and above</td>
+                <td>Varies (depends on the state)</td>
+            </tr>
+            <tr>
+                <td>Pre-Matric Scholarship Scheme for ST Students</td>
+                <td>Financial support to ST students studying in classes 1 to 10</td>
+                <td>Varies (depends on the state)</td>
+            </tr>
+            <tr>
+                <td>Merit Scholarship for ST Students</td>
+                <td>For academically talented ST students pursuing higher education</td>
+                <td>Varies (depends on the institution)</td>
+            </tr>
+            <tr>
+                <td>Post-Matric Scholarship for ST Students (State-specific)</td>
+                <td>Financial assistance to ST students studying in post-matric classes</td>
+                <td>Varies (depends on the state)</td>
+            </tr>
+            <tr>
+                <td>Post-Matric Scholarship Scheme for ST Students</td>
+                <td>Financial assistance to ST students studying in post-matric classes</td>
+                <td>Varies (depends on the state)</td>
+            </tr>
+            <tr>
+                <td>Post-Matric Scholarship for ST Students Pursuing Higher Education</td>
+                <td>Financial assistance to ST students pursuing higher education</td>
+                <td>Varies (depends on the state)</td>
+            </tr>
+            <tr>
+                <td>Pre-Matric Scholarship for ST Students Studying in Class 9 and 10</td>
+                <td>Financial assistance to ST students studying in classes 9 and 10</td>
+                <td>Varies (depends on the state)</td>
+            </tr>
+            <tr>
+                <td>Post-Doctoral Fellowship for ST Scholars</td>
+                <td>Research fellowship for ST scholars after obtaining Ph.D. degrees</td>
+                <td>Varies (depends on the institution)</td>
+            </tr>
+            <tr>
+                <td>Pre-Matric Scholarship for Children of those engaged in unclean occupations</td>
+                <td>Financial assistance to ST students whose parents are engaged in unclean occupations</td>
+                <td>Varies (depends on the state)</td>
+            </tr>
+            <tr>
+                <td>IndianOil Sports Scholarship</td>
+                <td>For talented young athletes from ST communities to support their training and development</td>
+                <td>Varies (usually around August)</td>
+            </tr>
+            <tr>
+                <td>ONGC Scholarship to Meritorious SC/ST Students</td>
+                <td>For meritorious SC/ST students pursuing professional courses in Engineering, MBBS, MBA, and Master's in Geology/Geophysics</td>
+                <td>Varies (usually around September)</td>
+            </tr>
+            <tr>
+                <td>Bihar Post-Matric Scholarships for SC/ST/OBC Students</td>
+                <td>Financial assistance to SC/ST/OBC students pursuing post-matric studies in Bihar</td>
+                <td>Varies (depends on the state)</td>
+            </tr>
+            <tr>
+                <td>Jindal Trust Scholarship for Indian Tribal Students</td>
+                <td>For tribal students pursuing education in various fields at recognized institutions</td>
+                <td>Varies (usually around October)</td>
+            </tr>
+            <tr>
+                <td>ST Scholarship for Top-Class Education</td>
+                <td>Financial assistance for ST students pursuing studies in premier institutions like IITs and IIMs</td>
+                <td>Varies (depends on the institution)</td>
+            </tr>
+            <tr>
+                <td>Rajiv Gandhi National Fellowship for ST Students</td>
+                <td>Research fellowship for ST students pursuing M.Phil. and Ph.D. degrees</td>
+                <td>Varies (depends on the institution)</td>
+            </tr>
+            <tr>
+                <td>Wipro Foundation Fellowship Program</td>
+                <td>For ST students pursuing postgraduate studies in Social Sciences and Development Studies</td>
+                <td>Varies (usually around July)</td>
+            </tr>
+            <tr>
+                <td>Adi Dravida Tribal Welfare Department Scholarship</td>
+                <td>For ST students pursuing higher education in Tamil Nadu</td>
+                <td>Varies (depends on the state)</td>
+            </tr>
+            <tr>
+                <td>ST Pre-Matric Scholarship Scheme, Tripura</td>
+                <td>For ST students studying in classes 9 and 10 in Tripura</td>
+                <td>Varies (depends on the state)</td>
+            </tr>
+            <tr>
+                <td>ST Post-Matric Scholarship Scheme, Arunachal Pradesh</td>
+                <td>Financial assistance to ST students pursuing post-matric studies in Arunachal Pradesh</td>
+                <td>Varies (depends on the state)</td>
+            </tr>
+            <tr>
+                <td>Mizoram Pre-Matric Scholarship for ST Students</td>
+                <td>Financial assistance to ST students studying in classes 1 to 10 in Mizoram</td>
+                <td>Varies (depends on the state)</td>
+            </tr>
+            <tr>
+                <td>Sikkim Post-Matric Scholarship Scheme for ST Students</td>
+                <td>Financial assistance to ST students pursuing post-matric studies in Sikkim</td>
+                <td>Varies (depends on the state)</td>
+            </tr>
+            <tr>
+                <td>Nagaland Pre-Matric Scholarship for ST Students</td>
+                <td>Financial assistance to ST students studying in classes 1 to 10 in Nagaland</td>
+                <td>Varies (depends on the state)</td>
+            </tr>
+            <tr>
+                <td>Tripura Post-Matric Scholarship for ST Students</td>
+                <td>Financial assistance to ST students pursuing post-matric studies in Tripura</td>
+                <td>Varies (depends on the state)</td>
+            </tr>
+            <tr>
+                <td>Uttarakhand Pre-Matric Scholarship for ST Students</td>
+                <td>Financial assistance to ST students studying in classes 1 to 10 in Uttarakhand</td>
+                <td>Varies (depends on the state)</td>
+            </tr>
+            <tr>
+                <td>ST Pre-Matric Scholarship Scheme, Manipur</td>
+                <td>For ST students studying in classes 9 and 10 in Manipur</td>
+                <td>Varies (depends on the state)</td>
+            </tr>
+            <tr>
+                <td>Meghalaya Post-Matric Scholarship for ST Students</td>
+                <td>Financial assistance to ST students pursuing post-matric studies in Meghalaya</td>
+                <td>Varies (depends on the state)</td>
+            </tr>
+            <tr>
+                <td>Kerala Pre-Matric Scholarship for ST Students</td>
+                <td>Financial assistance to ST students studying in classes 1 to 10 in Kerala</td>
+                <td>Varies (depends on the state)</td>
+            </tr>
+            <tr>
+                <td>Arunachal Pradesh Pre-Matric Scholarship for ST Students</td>
+                <td>Financial assistance to ST students studying in classes 1 to 10 in Arunachal Pradesh</td>
+                <td>Varies (depends on the state)</td>
+            </tr>
+            <tr>
+                <td>Pre-Matric Scholarship Scheme for ST Students</td>
+                <td>Financial assistance to ST students studying in pre-matric classes</td>
+                <td>Varies (depends on the state)</td>
+            </tr>
+        </tbody>
+    </table>
+
+</body>
+</html>
